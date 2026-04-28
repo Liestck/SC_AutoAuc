@@ -1,0 +1,7 @@
+opencv-python==4.8.1.78
+numpy==1.24.3
+pywin32==306
+dxcam==0.3.0
+pyglet==2.1.14
+Pillow==10.0.0
+PyAutoGUI==0.9.54
